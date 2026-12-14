@@ -3,5 +3,4 @@ node_modules/
 *.log
 .env
 .env.example
-implementation_plan.md
 .vscode/
